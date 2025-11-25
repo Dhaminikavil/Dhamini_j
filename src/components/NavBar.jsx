@@ -17,14 +17,10 @@ export default function NavBar() {
         },
         {
             id: 3,
-            text: "Portfolio"
-        },
-        {
-            id: 4,
             text: "Experience"
         },
         {
-            id: 5,
+            id: 4,
             text: "Contact"
         }
     ]
@@ -61,7 +57,7 @@ export default function NavBar() {
                 </div>
                 {menu && (
                     <div >
-                        <ul className='md:hodden flex flex-col item-center h-screen space-y-3 text-xl'>
+                        <ul className='md:hodden flex flex-col item-center h-screen space-y-6 text-xl'>
                             {
                                 navItems.map(({ id, text }) => (
                                     <li className="hover:scale-105 duration-200 cursor-pointer font-semibold" key={id}>     <Link
